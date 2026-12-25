@@ -1,5 +1,5 @@
 
-![MasterHead](https://static.sliit.lk/wp-content/uploads/2021/10/24070027/SLIIT.png)
+<p align="center"><a href="https://www.sliit.lk/"><img src="https://static.sliit.lk/wp-content/uploads/2021/10/24070027/SLIIT.png" alt="SLIIT" width="420" /></a></p>
 
 
 # Project Name - Network Tower (Site) Management System for Engenuity Telco Pvt Ltd
@@ -109,7 +109,100 @@ In conclusion, the Network Tower Site Management System is an essential tool for
 </table>
 
 
-<img alt="app" src="https://camo.githubusercontent.com/2a63ca5341c9dd769b3cf9c86d6e31c37c586cb6a32176b8797454aa683b500f/68747470733a2f2f6469676974616c65646765746563682e696e2f696d616765732f42616e6e65725f30332e676966">
+<p align="center"><img alt="app" src="https://digitaledgetech.in/images/Banner_03.gif" width="100%" /></p>
 
 ## Screenshots and demo video are available in the media/ folder.
+
+---
+
+## System Setup and Installation
+
+Follow these steps to run the Network Tower (Site) Management System on your computer. The project uses the MERN stack (MongoDB, Express.js, React.js and Node.js).
+
+### Prerequisites
+
+Install the following software before starting:
+
+- [Node.js (LTS)](https://nodejs.org/) and npm.
+- [Visual Studio Code](https://code.visualstudio.com/) or another code editor.
+- A MongoDB database. You can use [MongoDB Atlas](https://www.mongodb.com/atlas) or a local MongoDB installation.
+- Git (optional, if you clone the repository).
+
+Check that Node.js and npm are installed by opening a terminal and running:
+
+```bash
+node -v
+npm -v
+```
+
+### 1. Get the source code
+
+Clone the repository or download and extract the ZIP file. Open the `Network_Tower_Management_System` folder in your code editor. This folder contains the `client` and `server` directories.
+
+```text
+Network_Tower_Management_System/
+├── client/
+└── server/
+```
+
+### 2. Configure MongoDB
+
+Create a MongoDB database and obtain its connection string. For MongoDB Atlas, create a database user and allow your computer's IP address in Network Access. Replace the username, password and database name in the connection string with your own values.
+
+### 3. Configure the backend environment
+
+Inside `Network_Tower_Management_System/server`, create a file named `.env` and add:
+
+```env
+JWT_SECRET=replace_with_a_long_random_secret
+MONGODB_URI=mongodb+srv://USERNAME:PASSWORD@YOUR_CLUSTER.mongodb.net/NetworkTowsersDB?retryWrites=true&w=majority
+PORT=4000
+```
+
+Replace the example values with your own credentials. If you use a local MongoDB server, use its local connection URI instead. Do not commit `.env` to GitHub or share database credentials.
+
+### 4. Install and start the backend
+
+Open a terminal and run:
+
+```bash
+cd Network_Tower_Management_System/server
+npm install
+npm start
+```
+
+The backend uses the `start` script defined in `server/package.json`. When the database connection succeeds, the terminal should display a message similar to `Server listening on 4000`. Keep this terminal running.
+
+### 5. Install and start the frontend
+
+Open a second terminal and run:
+
+```bash
+cd Network_Tower_Management_System/client
+npm install
+npm start
+```
+
+The React development server should open the application in your browser. If it does not open automatically, visit [http://localhost:3000](http://localhost:3000). Keep this terminal running as well.
+
+### 6. Access the application
+
+- Frontend: [http://localhost:3000](http://localhost:3000)
+- Backend: `http://localhost:4000`
+- Backend API base path: `http://localhost:4000/api`
+
+Use an account that already exists in the connected database. The repository setup does not specify default login credentials.
+
+### 7. Run the system next time
+
+After the dependencies have been installed, start the backend and frontend in two separate terminals using `npm start` from their respective directories. You do not need to run `npm install` again unless dependencies change or `node_modules` is removed.
+
+### Troubleshooting
+
+- **`node` or `npm` is not recognized:** Install Node.js and reopen the terminal.
+- **MongoDB connection error:** Check the `MONGODB_URI`, database username/password, and MongoDB Atlas Network Access settings.
+- **Port 4000 is already in use:** Stop the process using that port before starting the backend.
+- **Port 3000 is already in use:** Stop the other development server or accept React's prompt to use another port.
+- **Missing package/module errors:** Run `npm install` in the folder (`server` or `client`) that reports the error.
+- **Login fails:** Confirm that the database contains a valid user account.
 
