@@ -1,17 +1,13 @@
-
-<p align="center"><a href="https://www.sliit.lk/"><img src="https://static.sliit.lk/wp-content/uploads/2021/10/24070027/SLIIT.png" alt="SLIIT" width="420" /></a></p>
-
-
-# Project Name - Network Tower (Site) Management System for Engenuity Telco Pvt Ltd
+# Project Name - Network Tower (Site) Management System for Engenuity Telco Pvt Ltd 📡
 # Batch - WD_B01
-### Group Leader - IT21266300 - Mr. Bandara K.M.V.T. (IT21266300) - Network Tower (Site) Information Management System
-### Member 2 - IT21266096 - Mr. Bandara R.M.D.L. (IT21266096)     - Finance Management
-### Member 3 - IT21268830 - Mr.Chandrasena H.M.K.G.J.K.(IT21268830) -Contractor Information Management
-### Member 4 - IT21298158 - Mr.Kiriwaththuduwa K.C.N (IT21298158) - Environment and Safety Management
-### Member 5 - IT21355882 - Miss.Chamodya W.A.H.(IT21355882)      - Contact information system 
-### Member 6 - IT21238444 - Miss.Wimalarathna D.M.A.T.(IT21238444) - Transport management
-### Member 7 - IT21700156 - Miss.Nanayakkara A.A.R.(IT21700156)   - Staff Management
-### Member 8 - IT21220388 - Mr.Senadheera W.D.N.D. (IT21220388)   - Document management system
+### IT21266300 - Mr. Bandara K.M.V.T. (IT21266300) - Network Tower (Site) Information Management System
+### IT21266096 - Mr. Bandara R.M.D.L. (IT21266096)     - Finance Management
+### IT21268830 - Mr.Chandrasena H.M.K.G.J.K.(IT21268830) -Contractor Information Management
+### IT21298158 - Mr.Kiriwaththuduwa K.C.N (IT21298158) - Environment and Safety Management
+### IT21355882 - Miss.Chamodya W.A.H.(IT21355882)      - Contact information system 
+### IT21238444 - Miss.Wimalarathna D.M.A.T.(IT21238444) - Transport management
+### IT21700156 - Miss.Nanayakkara A.A.R.(IT21700156)   - Staff Management
+### IT21220388 - Mr.Senadheera W.D.N.D. (IT21220388)   - Document management system
 
 #### Brief Description of Project - 
 The Network Tower Site Management System is a software-based tool designed to manage and maintain the network tower sites of Engnuity Telco Pvt Limited. The system consists of eight main functions that ensure efficient management and utilization of resources, compliance with regulations, and maintenance of financial health.
@@ -53,58 +49,49 @@ In conclusion, the Network Tower Site Management System is an essential tool for
             <td>IT21266300</td>
             <td>0714397766</td>
             <td>it21266300@my.sliit.lk</td>
-            <td><img src="https://img.shields.io/badge/⭐-Leader-red"></td>
         </tr>
         <tr>
             <td>Bandara R.M.D.L</td>
             <td>IT21266096</td>
             <td>0716816224</td>
             <td>it21266096@my.sliit.lk</td>
-            <td><img src="https://img.shields.io/badge/⭐-Member-blue"></td>
         </tr>
           <tr>
             <td>Chandrasena H.M.K.G.J.K </td>
             <td>IT21268830</td>
             <td>0779273741</td>
             <td>it21268830@my.sliit.lk</td>
-            <td><img src="https://img.shields.io/badge/⭐-Member-blue"></td>
         </tr>
         <tr>
             <td>Kiriwaththuduwa K.C.N</td>
             <td>IT21298158</td>
             <td>0701399308</td>
             <td>it21298158@my.sliit.lk</td>
-            <td><img src="https://img.shields.io/badge/⭐-Member-blue"></td>
         </tr>
          <tr>
             <td>Chamodya W.A.H</td>
             <td>IT21355882</td>
             <td>0767536025</td>
             <td>it21355882@my.sliit.lk</td>
-            <td><img src="https://img.shields.io/badge/⭐-Member-blue"></td>
          </tr>
         <tr>
             <td>Wimalarathna D.M.A.T</td>
             <td>IT21238444</td>
             <td>0701399308</td>
             <td>it21238444@my.sliit.lk</td>
-            <td><img src="https://img.shields.io/badge/⭐-Member-blue"></td>
          </tr>
          <tr>
             <td>Nanayakkara A.A.R</td>
             <td>IT21700156</td>
             <td>0719663229</td>
             <td>it21700156@my.sliit.lk</td>
-            <td><img src="https://img.shields.io/badge/⭐-Member-blue"></td>
         </tr>
          <tr>
             <td>Senadheera W.D.N.D</td>
             <td>IT21220388</td>
             <td>0702774093</td>
             <td>it21220388@my.sliit.lk</td>
-            <td><img src="https://img.shields.io/badge/⭐-Member-blue"></td>
         </tr>
-        <!-- and so on... -->
     </tbody>
 </table>
 
@@ -113,7 +100,6 @@ In conclusion, the Network Tower Site Management System is an essential tool for
 
 ## Screenshots and demo video are available in the media/ folder.
 
----
 
 ## System Setup and Installation
 
